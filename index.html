@@ -3,71 +3,101 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aʀsʟᴀɴ × Dᴇsɪɢɴᴇʀ | Portfolio</title>
+    <title>Aʀsʟᴀɴ × Dᴇsɪɢɴᴇʀ | Elite Studio</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700;900&display=swap');
         
-        body { font-family: 'Poppins', sans-serif; background: #050505; color: white; }
-        .glass { background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.1); }
-        .gradient-text { background: linear-gradient(135deg, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .hover-lift { transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
-        .hover-lift:hover { transform: scale(1.03); box-shadow: 0 20px 30px -10px rgba(99, 102, 241, 0.4); }
-        .modal-fade { animation: fadeIn 0.3s ease-out; }
-        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        body { font-family: 'Outfit', sans-serif; background-color: #030303; color: #f8fafc; }
+        
+        .premium-gradient { background: linear-gradient(135deg, #4f46e5, #7e22ce); }
+        .glass-card { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.08); }
+        
+        .fade-in { opacity: 0; animation: fadeIn 0.8s forwards; }
+        @keyframes fadeIn { to { opacity: 1; } }
+        
+        .gallery-item { transition: all 0.5s cubic-bezier(0.165, 0.84, 0.44, 1); cursor: pointer; }
+        .gallery-item:hover { transform: scale(1.05) rotate(1deg); z-index: 10; }
+
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #030303; }
+        ::-webkit-scrollbar-thumb { background: #4f46e5; border-radius: 10px; }
     </style>
 </head>
-<body class="min-h-screen">
+<body class="selection:bg-indigo-500 selection:text-white">
 
-    <!-- Hero Section -->
-    <header class="py-20 px-6 text-center animate-in fade-in duration-1000">
-        <div class="relative inline-block group">
-            <div class="w-44 h-44 rounded-3xl border-4 border-indigo-500/30 p-2 mx-auto overflow-hidden rotate-3 group-hover:rotate-0 transition-transform duration-500">
-                <img src="https://i.ibb.co/XPsBDWJ/701538273-122099288811326951-1747716411909073837-n.jpg" alt="Arslan" class="w-full h-full rounded-2xl object-cover shadow-2xl">
-            </div>
-            <div class="absolute bottom-2 right-4 w-6 h-6 bg-green-500 rounded-full border-4 border-black animate-pulse"></div>
-        </div>
-        <h1 class="text-5xl md:text-7xl font-bold mt-8 gradient-text font-[Orbitron]">Aʀsʟᴀɴ × Dᴇsɪɢɴᴇʀ</h1>
-        <p class="text-slate-400 mt-4 text-xl">Professional Gaming DPs & Flex Graphics</p>
+    <header class="min-h-[80vh] flex flex-col items-center justify-center p-6 text-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,_#312e81_0%,_#030303_70%)] opacity-40"></div>
         
-        <!-- Order Now Button -->
-        <div class="mt-8">
-            <a href="https://wa.me/923455672710" target="_blank" class="inline-flex items-center gap-2 px-10 py-4 bg-indigo-600 hover:bg-indigo-500 text-white rounded-2xl font-bold text-lg shadow-lg shadow-indigo-500/20 transition-all hover:scale-105">
-                <span>Order Now (WhatsApp)</span>
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.003 3.238l-.58 2.137 2.187-.573c.978.58 2.37.96 3.157.969h.001c3.182 0 5.767-2.587 5.768-5.768.001-3.181-2.586-5.767-5.768-5.767zm3.324 7.373c-.15.419-1.014.475-1.423.475-.409 0-.899.199-2.311-.358-1.956-.763-3.176-2.825-3.264-2.946-.089-.12-.728-.969-.728-1.847s.467-1.344.634-1.513c.166-.167.362-.21.488-.21.126 0 .252.001.363.003.111.001.261-.005.408.355.15.358.51 1.246.554 1.336.044.09.074.195.015.316-.06.12-.089.195-.178.299-.089.103-.186.223-.267.304-.089.09-.184.189-.083.359.101.17.449.742.964 1.201.662.595 1.217.779 1.383.869.167.09.267.075.367-.044.1-.119.432-.505.547-.678.115-.173.23-.145.388-.088.158.058 1.018.475 1.192.562.174.087.289.13.332.203.044.073.044.422-.106.841z"/></svg>
+        <div class="relative z-10 fade-in">
+            <div class="relative group w-36 h-36 md:w-48 md:h-48 mx-auto mb-8">
+                <div class="absolute inset-0 bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full blur-xl opacity-50 group-hover:opacity-75 transition-opacity"></div>
+                <img src="https://i.ibb.co/XPsBDWJ/701538273-122099288811326951-1747716411909073837-n.jpg" alt="Profile" class="w-full h-full rounded-full object-cover border-4 border-slate-900 relative z-10">
+            </div>
+            
+            <h1 class="text-5xl md:text-8xl font-black mb-6 tracking-tighter">Aʀsʟᴀɴ <span class="text-indigo-500">×</span> Dᴇsɪɢɴᴇʀ</h1>
+            <p class="text-slate-400 text-lg md:text-xl max-w-lg mx-auto mb-10 leading-relaxed">Elite Gaming Graphics, Professional DPs & Flex Designs. Elevate your presence to the next level.</p>
+            
+            <a href="https://wa.me/923455672710" class="group relative px-10 py-5 rounded-full font-bold text-lg overflow-hidden transition-all hover:scale-105 inline-flex items-center gap-2">
+                <span class="absolute inset-0 bg-indigo-600 group-hover:bg-indigo-500 transition-colors"></span>
+                <span class="relative flex items-center gap-2">ORDER NOW ON WHATSAPP 🚀</span>
             </a>
         </div>
     </header>
 
-    <section class="max-w-6xl mx-auto px-6 py-10">
-        <h2 class="text-2xl font-bold mb-10 text-center text-indigo-400 uppercase tracking-widest">Portfolio Gallery</h2>
-        <div id="gallery" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
-            <!-- Images will be injected here -->
+    <section class="max-w-5xl mx-auto px-6 py-20">
+        <h2 class="text-4xl font-black text-center mb-16">Client Feedback</h2>
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="glass-card p-8 rounded-[2rem]">
+                <p class="text-slate-400 italic mb-6 leading-relaxed">"Absolutely top-tier designs! The delivery was lightning fast."</p>
+                <div class="font-bold text-indigo-400">— ProGamer</div>
+            </div>
+            <div class="glass-card p-8 rounded-[2rem]">
+                <p class="text-slate-400 italic mb-6 leading-relaxed">"Arslan's design sense is incredible. My stream looks professional now."</p>
+                <div class="font-bold text-indigo-400">— StreamerX</div>
+            </div>
+            <div class="glass-card p-8 rounded-[2rem]">
+                <p class="text-slate-400 italic mb-6 leading-relaxed">"Best DP I've ever had. Highly recommend this designer."</p>
+                <div class="font-bold text-indigo-400">— GamerOne</div>
+            </div>
         </div>
     </section>
 
-    <footer class="py-16 glass mt-20 text-center border-t border-slate-800">
-        <h3 class="text-xl font-bold mb-8">Follow Me</h3>
-        <div class="flex justify-center gap-4 md:gap-8 flex-wrap">
-            <a href="https://www.tiktok.com/@arslanxdesigner" target="_blank" class="px-8 py-3 bg-white text-black rounded-xl hover:bg-slate-200 transition shadow-lg font-bold">TikTok</a>
-            <a href="https://www.facebook.com/profile.php?id=61589808556023" target="_blank" class="px-8 py-3 bg-blue-600 rounded-xl hover:bg-blue-700 transition shadow-lg text-white font-bold">Facebook</a>
-            <button onclick="showComingSoon()" class="px-8 py-3 bg-pink-600 rounded-xl hover:bg-pink-700 transition shadow-lg text-white font-bold">Instagram</button>
+    <section class="max-w-7xl mx-auto px-6 py-10">
+        <h2 class="text-4xl font-black mb-16 text-center">Portfolio Gallery</h2>
+        <div id="gallery-grid" class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <!-- JS Populated -->
         </div>
-        <p class="mt-12 text-slate-500 text-sm">© 2026 Aʀsʟᴀɴ × Dᴇsɪɢɴᴇʀ. All Rights Reserved.</p>
+    </section>
+
+    <footer class="py-24 text-center">
+        <div class="flex justify-center gap-6 mb-12">
+            <!-- TikTok Icon -->
+            <a href="https://www.tiktok.com/@arslanxdesigner" target="_blank" class="w-16 h-16 flex items-center justify-center rounded-2xl glass-card hover:bg-indigo-600 transition-all hover:-translate-y-2 group">
+                <svg class="w-8 h-8 fill-white" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.77 0 2.89 2.89 0 0 1 2.89-2.89c.35 0 .69.05 1 .14V9.69a6.63 6.63 0 0 0-1-.07A6.33 6.33 0 0 0 5 16.03a6.33 6.33 0 0 0 6.33 6.33 6.33 6.33 0 0 0 6.33-6.33V6.69z"/></svg>
+            </a>
+            <!-- Facebook Icon -->
+            <a href="https://www.facebook.com/profile.php?id=61589808556023" target="_blank" class="w-16 h-16 flex items-center justify-center rounded-2xl glass-card hover:bg-indigo-600 transition-all hover:-translate-y-2 group">
+                <svg class="w-8 h-8 fill-white" viewBox="0 0 24 24"><path d="M24 12.07c0-6.63-5.37-12-12-12s-12 5.37-12 12c0 5.99 4.38 10.97 10.12 11.87v-8.39h-3.04v-3.48h3.04v-2.64c0-3.02 1.8-4.69 4.56-4.69 1.31 0 2.68.23 2.68.23v2.94h-1.51c-1.49 0-1.96.93-1.96 1.88v2.24h3.32l-.53 3.48h-2.79v8.39c5.74-.9 10.12-5.88 10.12-11.87z"/></svg>
+            </a>
+            <!-- Instagram Icon (Coming Soon) -->
+            <button onclick="showComingSoon()" class="w-16 h-16 flex items-center justify-center rounded-2xl glass-card hover:bg-indigo-600 transition-all hover:-translate-y-2 group">
+                <svg class="w-8 h-8 fill-white" viewBox="0 0 24 24"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.24 2.22.41.56.22.96.48 1.38.9.43.43.68.82.9 1.38.17.42.36 1.05.41 2.22.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.24 1.8-.41 2.22-.22.56-.48.96-.9 1.38-.43.43-.82.68-1.38.9-.42.17-1.05.36-2.22.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.24-2.22-.41-.56-.22-.96-.48-1.38-.9-.43-.43-.68-.82-.9-1.38-.17-.42-.36-1.05-.41-2.22-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.24-1.8.41-2.22.22-.56.48-.96.9-1.38.43-.43.82-.68 1.38-.9.42-.17 1.05-.36 2.22-.41 1.27-.06 1.65-.07 4.85-.07m0-2.16C8.74 0 8.33 0 7.05.07 5.77.12 4.9.34 4.14.64c-.75.29-1.39.69-2.03 1.33C1.47 2.61 1.07 3.25.78 4 1.48 4.76.12 5.65.07 6.93 0 8.21 0 8.62 0 12s0 3.79.07 5.07c.05 1.28.27 2.15.57 2.91.29.75.69 1.39 1.33 2.03.64.64 1.28 1.04 2.03 1.33.76.3 1.63.52 2.91.57 1.28.07 1.69.07 5.07.07s3.79 0 5.07-.07c1.28-.05 2.15-.27 2.91-.57.75-.29 1.39-.69 2.03-1.33.64-.64 1.04-1.28 1.33-2.03.3-.76.52-1.63.57-2.91.07-1.28.07-1.69.07-5.07s0-3.79-.07-5.07c-.05-1.28-.27-2.15-.57-2.91-.29-.75-.69-1.39-1.33-2.03-.64-.64-1.28-1.04-2.03-1.33-.76-.3-1.63-.52-2.91-.57C15.79 0 15.38 0 12 0zm0 5.84a6.16 6.16 0 1 0 6.16 6.16 6.16 6.16 0 0 0-6.16-6.16zm0 10.16a4 4 0 1 1 4-4 4 4 0 0 1-4 4zm7.65-11.12a1.44 1.44 0 1 1-1.44-1.44 1.44 1.44 0 0 1 1.44 1.44z"/></svg>
+            </button>
+        </div>
+        <p class="text-slate-600">© 2026 Arslan Designer. Built with precision.</p>
     </footer>
 
-    <!-- Lightbox -->
-    <div id="lightbox" class="fixed inset-0 z-50 hidden bg-black/95 flex items-center justify-center p-4 modal-fade">
-        <button onclick="closeLightbox()" class="absolute top-6 right-6 text-white text-4xl hover:text-indigo-400 transition">&times;</button>
-        <img id="lightbox-img" src="" alt="Full View" class="max-h-[85vh] max-w-full rounded-2xl shadow-2xl shadow-indigo-500/20">
+    <div id="lightbox" onclick="closeLightbox()" class="fixed inset-0 z-50 hidden bg-black/95 backdrop-blur-xl flex items-center justify-center p-4">
+        <img id="lightbox-img" src="" class="max-h-[90vh] rounded-3xl border border-slate-700">
     </div>
 
-    <!-- Coming Soon -->
-    <div id="soon-modal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4 modal-fade">
-        <div class="bg-slate-900 p-8 rounded-3xl border border-slate-700 text-center shadow-2xl max-w-sm">
-            <h3 class="text-2xl font-bold text-white">Coming Soon!</h3>
-            <p class="text-slate-400 mt-2">I am working on my Instagram page, stay tuned.</p>
-            <button onclick="closeComingSoon()" class="mt-6 w-full py-3 bg-indigo-600 hover:bg-indigo-500 rounded-xl font-bold transition">Close</button>
+    <div id="modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+        <div class="absolute inset-0 bg-black/80 backdrop-blur-sm" onclick="closeModal()"></div>
+        <div class="glass-card p-8 rounded-3xl text-center max-w-sm relative z-10 border border-indigo-500/20">
+            <h3 class="text-2xl font-bold mb-4">Coming Soon</h3>
+            <p class="text-slate-400 mb-6">Stay tuned! My Instagram is launching shortly.</p>
+            <button onclick="closeModal()" class="w-full py-3 bg-indigo-600 rounded-full font-bold hover:bg-indigo-500 transition-all">Close</button>
         </div>
     </div>
 
@@ -84,25 +114,16 @@
             "https://i.ibb.co/93kz7QCT/Whats-App-Image-2026-05-18-at-9-40-49-PM.jpg",
             "https://i.ibb.co/jv7kL4sn/Whats-App-Image-2026-05-18-at-11-00-26-PM.jpg",
             "https://i.ibb.co/Vpt2pqmK/Whats-App-Image-2026-05-19-at-11-10-29-AM.jpg",
-            "https://i.ibb.co/wZwqDkgV/Whats-App-Image-2026-05-19-at-4-03-02-PM.jpg",
-            "https://i.ibb.co/DgRxppsh/Whats-App-Image-2026-05-20-at-12-03-34-AM.jpg",
-            "https://i.ibb.co/TDZw58Fh/Whats-App-Image-2026-05-20-at-10-20-23-AM.jpg",
-            "https://i.ibb.co/0RqKVWgZ/Whats-App-Image-2026-05-20-at-10-20-39-AM.jpg",
-            "https://i.ibb.co/kVCzL5K1/Whats-App-Image-2026-05-20-at-11-59-19-PM.jpg",
-            "https://i.ibb.co/Ldbpxxcj/Whats-App-Image-2026-05-21-at-12-50-58-AM.jpg",
-            "https://i.ibb.co/23s9z4Jg/Whats-App-Image-2026-05-21-at-1-05-04-AM.jpg",
-            "https://i.ibb.co/rKDVk8LQ/Whats-App-Image-2026-05-21-at-1-09-06-AM.jpg",
-            "https://i.ibb.co/zV52RbYw/Whats-App-Image-2026-05-21-at-1-16-05-AM.jpg",
-            "https://i.ibb.co/xtF65Bks/Whats-App-Image-2026-05-22-at-4-22-06-PM.jpg",
-            "https://i.ibb.co/r83bWw4/Whats-App-Image-2026-05-22-at-5-15-43-PM.jpg"
+            "https://i.ibb.co/wZwqDkgV/Whats-App-Image-2026-05-19-at-4-03-02-PM.jpg"
         ];
 
-        const gallery = document.getElementById('gallery');
+        const grid = document.getElementById('gallery-grid');
         images.forEach(src => {
             const div = document.createElement('div');
-            div.className = "rounded-2xl overflow-hidden hover-lift border border-slate-700 bg-slate-900 cursor-pointer shadow-md";
-            div.innerHTML = `<img src="${src}" alt="Work" class="w-full h-48 object-cover transition-opacity hover:opacity-80" onclick="openLightbox('${src}')">`;
-            gallery.appendChild(div);
+            div.className = "gallery-item aspect-square overflow-hidden rounded-3xl glass-card border border-slate-800";
+            div.innerHTML = `<img src="${src}" class="w-full h-full object-cover">`;
+            div.onclick = () => openLightbox(src);
+            grid.appendChild(div);
         });
 
         function openLightbox(src) {
@@ -110,8 +131,8 @@
             document.getElementById('lightbox').classList.remove('hidden');
         }
         function closeLightbox() { document.getElementById('lightbox').classList.add('hidden'); }
-        function showComingSoon() { document.getElementById('soon-modal').classList.remove('hidden'); }
-        function closeComingSoon() { document.getElementById('soon-modal').classList.add('hidden'); }
+        function showComingSoon() { document.getElementById('modal').classList.remove('hidden'); }
+        function closeModal() { document.getElementById('modal').classList.add('hidden'); }
     </script>
 </body>
 </html>
