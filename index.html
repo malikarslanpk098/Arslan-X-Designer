@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aʀsʟᴀɴ × Dᴇsɪɢɴᴇʀ | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap');
+        
+        body { font-family: 'Poppins', sans-serif; background: #050505; color: white; }
+        .glass { background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.1); }
+        .gradient-text { background: linear-gradient(135deg, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hover-lift { transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        .hover-lift:hover { transform: scale(1.03); box-shadow: 0 20px 30px -10px rgba(99, 102, 241, 0.4); }
+        .modal-fade { animation: fadeIn 0.3s ease-out; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <!-- Hero Section -->
+    <header class="py-20 px-6 text-center animate-in fade-in duration-1000">
+        <div class="relative inline-block group">
+            <div class="w-44 h-44 rounded-3xl border-4 border-indigo-500/30 p-2 mx-auto overflow-hidden rotate-3 group-hover:rotate-0 transition-transform duration-500">
+                <img src="https://i.ibb.co/XPsBDWJ/701538273-122099288811326951-1747716411909073837-n.jpg" alt="Arslan" class="w-full h-full rounded-2xl object-cover shadow-2xl">
+            </div>
+            <div class="absolute bottom-2 right-4 w-6 h-6 bg-green-500 rounded-full border-4 border-black animate-pulse"></div>
+        </div>
+        <h1 class="text-5xl md:text-7xl font-bold mt-8 gradient-text font-[Orbitron]">Aʀsʟᴀɴ × Dᴇsɪɢɴᴇʀ</h1>
+        <p class="text-slate-400 mt-4 text-xl">Professional Gaming DPs & Flex Graphics</p>
+        
+        <!-- Order Now Button -->
+        <div class="mt-8">
+            <a href="https://wa.me/923455672710" target="_blank" class="inline-flex items-center gap-2 px-10 py-4 bg-indigo-600 hover:bg-indigo-500 text-white rounded-2xl font-bold text-lg shadow-lg shadow-indigo-500/20 transition-all hover:scale-105">
+                <span>Order Now (WhatsApp)</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.003 3.238l-.58 2.137 2.187-.573c.978.58 2.37.96 3.157.969h.001c3.182 0 5.767-2.587 5.768-5.768.001-3.181-2.586-5.767-5.768-5.767zm3.324 7.373c-.15.419-1.014.475-1.423.475-.409 0-.899.199-2.311-.358-1.956-.763-3.176-2.825-3.264-2.946-.089-.12-.728-.969-.728-1.847s.467-1.344.634-1.513c.166-.167.362-.21.488-.21.126 0 .252.001.363.003.111.001.261-.005.408.355.15.358.51 1.246.554 1.336.044.09.074.195.015.316-.06.12-.089.195-.178.299-.089.103-.186.223-.267.304-.089.09-.184.189-.083.359.101.17.449.742.964 1.201.662.595 1.217.779 1.383.869.167.09.267.075.367-.044.1-.119.432-.505.547-.678.115-.173.23-.145.388-.088.158.058 1.018.475 1.192.562.174.087.289.13.332.203.044.073.044.422-.106.841z"/></svg>
+            </a>
+        </div>
+    </header>
+
+    <section class="max-w-6xl mx-auto px-6 py-10">
+        <h2 class="text-2xl font-bold mb-10 text-center text-indigo-400 uppercase tracking-widest">Portfolio Gallery</h2>
+        <div id="gallery" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
+            <!-- Images will be injected here -->
+        </div>
+    </section>
+
+    <footer class="py-16 glass mt-20 text-center border-t border-slate-800">
+        <h3 class="text-xl font-bold mb-8">Follow Me</h3>
+        <div class="flex justify-center gap-4 md:gap-8 flex-wrap">
+            <a href="https://www.tiktok.com/@arslanxdesigner" target="_blank" class="px-8 py-3 bg-white text-black rounded-xl hover:bg-slate-200 transition shadow-lg font-bold">TikTok</a>
+            <a href="https://www.facebook.com/profile.php?id=61589808556023" target="_blank" class="px-8 py-3 bg-blue-600 rounded-xl hover:bg-blue-700 transition shadow-lg text-white font-bold">Facebook</a>
+            <button onclick="showComingSoon()" class="px-8 py-3 bg-pink-600 rounded-xl hover:bg-pink-700 transition shadow-lg text-white font-bold">Instagram</button>
+        </div>
+        <p class="mt-12 text-slate-500 text-sm">© 2026 Aʀsʟᴀɴ × Dᴇsɪɢɴᴇʀ. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="fixed inset-0 z-50 hidden bg-black/95 flex items-center justify-center p-4 modal-fade">
+        <button onclick="closeLightbox()" class="absolute top-6 right-6 text-white text-4xl hover:text-indigo-400 transition">&times;</button>
+        <img id="lightbox-img" src="" alt="Full View" class="max-h-[85vh] max-w-full rounded-2xl shadow-2xl shadow-indigo-500/20">
+    </div>
+
+    <!-- Coming Soon -->
+    <div id="soon-modal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4 modal-fade">
+        <div class="bg-slate-900 p-8 rounded-3xl border border-slate-700 text-center shadow-2xl max-w-sm">
+            <h3 class="text-2xl font-bold text-white">Coming Soon!</h3>
+            <p class="text-slate-400 mt-2">I am working on my Instagram page, stay tuned.</p>
+            <button onclick="closeComingSoon()" class="mt-6 w-full py-3 bg-indigo-600 hover:bg-indigo-500 rounded-xl font-bold transition">Close</button>
+        </div>
+    </div>
+
+    <script>
+        const images = [
+            "https://i.ibb.co/HffhMxHJ/700625928-122099288979326951-312649308466526211-n.jpg",
+            "https://i.ibb.co/4nfFK8NC/Whats-App-Image-2026-05-22-at-5-05-00-PM.jpg",
+            "https://i.ibb.co/QvMThK85/Whats-App-Image-2026-05-16-at-3-12-32-PM.jpg",
+            "https://i.ibb.co/60Jzv6CL/Whats-App-Image-2026-05-16-at-4-12-42-PM.jpg",
+            "https://i.ibb.co/FLKWZxDX/Whats-App-Image-2026-05-16-at-4-35-06-PM.jpg",
+            "https://i.ibb.co/FPTZg1r/Whats-App-Image-2026-05-16-at-4-42-06-PM.jpg",
+            "https://i.ibb.co/DfQSVHcp/Whats-App-Image-2026-05-16-at-11-29-44-PM.jpg",
+            "https://i.ibb.co/qMTvhhTj/Whats-App-Image-2026-05-17-at-2-04-56-PM.jpg",
+            "https://i.ibb.co/93kz7QCT/Whats-App-Image-2026-05-18-at-9-40-49-PM.jpg",
+            "https://i.ibb.co/jv7kL4sn/Whats-App-Image-2026-05-18-at-11-00-26-PM.jpg",
+            "https://i.ibb.co/Vpt2pqmK/Whats-App-Image-2026-05-19-at-11-10-29-AM.jpg",
+            "https://i.ibb.co/wZwqDkgV/Whats-App-Image-2026-05-19-at-4-03-02-PM.jpg",
+            "https://i.ibb.co/DgRxppsh/Whats-App-Image-2026-05-20-at-12-03-34-AM.jpg",
+            "https://i.ibb.co/TDZw58Fh/Whats-App-Image-2026-05-20-at-10-20-23-AM.jpg",
+            "https://i.ibb.co/0RqKVWgZ/Whats-App-Image-2026-05-20-at-10-20-39-AM.jpg",
+            "https://i.ibb.co/kVCzL5K1/Whats-App-Image-2026-05-20-at-11-59-19-PM.jpg",
+            "https://i.ibb.co/Ldbpxxcj/Whats-App-Image-2026-05-21-at-12-50-58-AM.jpg",
+            "https://i.ibb.co/23s9z4Jg/Whats-App-Image-2026-05-21-at-1-05-04-AM.jpg",
+            "https://i.ibb.co/rKDVk8LQ/Whats-App-Image-2026-05-21-at-1-09-06-AM.jpg",
+            "https://i.ibb.co/zV52RbYw/Whats-App-Image-2026-05-21-at-1-16-05-AM.jpg",
+            "https://i.ibb.co/xtF65Bks/Whats-App-Image-2026-05-22-at-4-22-06-PM.jpg",
+            "https://i.ibb.co/r83bWw4/Whats-App-Image-2026-05-22-at-5-15-43-PM.jpg"
+        ];
+
+        const gallery = document.getElementById('gallery');
+        images.forEach(src => {
+            const div = document.createElement('div');
+            div.className = "rounded-2xl overflow-hidden hover-lift border border-slate-700 bg-slate-900 cursor-pointer shadow-md";
+            div.innerHTML = `<img src="${src}" alt="Work" class="w-full h-48 object-cover transition-opacity hover:opacity-80" onclick="openLightbox('${src}')">`;
+            gallery.appendChild(div);
+        });
+
+        function openLightbox(src) {
+            document.getElementById('lightbox-img').src = src;
+            document.getElementById('lightbox').classList.remove('hidden');
+        }
+        function closeLightbox() { document.getElementById('lightbox').classList.add('hidden'); }
+        function showComingSoon() { document.getElementById('soon-modal').classList.remove('hidden'); }
+        function closeComingSoon() { document.getElementById('soon-modal').classList.add('hidden'); }
+    </script>
+</body>
+</html>
